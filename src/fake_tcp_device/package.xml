@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>fake_tcp_device</name>
+  <version>0.1.0</version>
+  <description>疑似計測装置：温度の値を TCP で送り続けるサーバー（実機の代わり）</description>
+  <maintainer email="285367716+sou4862ii-art@users.noreply.github.com">sou4862ii-art</maintainer>
+  <license>MIT</license>
+  <test_depend>python3-pytest</test_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

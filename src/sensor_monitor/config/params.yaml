@@ -1,0 +1,17 @@
+# ノードの設定値。ここを書き換えれば、ビルドし直さずに動きを変えられる
+tcp_sensor_bridge:
+  ros__parameters:
+    host: "127.0.0.1"
+    port: 5000
+    frame_id: "sensor"
+    reconnect_interval: 1.0       # 再接続の最初の待ち時間 [秒]
+    max_reconnect_interval: 8.0   # 再接続の待ち時間の上限 [秒]
+    stale_timeout: 2.0            # この秒数データが来なければ "stale"
+
+sensor_monitor:
+  ros__parameters:
+    threshold_high: 30.0          # この温度以上で停止
+    hysteresis: 1.0               # 停止後は 29.0 未満に下がるまで再開しない
+    stale_timeout: 2.0            # この秒数データが来なければ停止
+    linear_speed: 1.5
+    angular_speed: 1.0
