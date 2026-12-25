@@ -8,6 +8,10 @@ tcp_sensor_bridge:
     max_reconnect_interval: 8.0   # 再接続の待ち時間の上限 [秒]
     stale_timeout: 2.0            # この秒数データが来なければ "stale"
 
+moving_average:
+  ros__parameters:
+    window_size: 5                # 平均するデータの件数（1〜1000）
+
 sensor_monitor:
   ros__parameters:
     threshold_high: 30.0          # この温度以上で停止

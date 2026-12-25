@@ -38,6 +38,8 @@ def generate_launch_description():
                         '--drop-every', LaunchConfiguration('drop_every')]),
         Node(package='tcp_sensor_bridge', executable='bridge_node', name='tcp_sensor_bridge',
              output='screen', parameters=[params]),
+        Node(package='sensor_filter', executable='moving_average_node', name='moving_average',
+             output='screen', parameters=[params]),
         Node(package='sensor_monitor', executable='monitor_node', name='sensor_monitor',
              output='screen', parameters=[params]),
     ])
